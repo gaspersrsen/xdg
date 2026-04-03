@@ -1,0 +1,52 @@
+[  0%] Built target enclosed.h5m
+[  0%] Built target pwr_pincell.h5m
+[  0%] Built target cube-mesh-no-geom.exo
+[  0%] Built target cube.h5m
+[  0%] Built target overlap.h5m
+[  0%] Built target no_overlap.h5m
+[  0%] Built target brick-sidesets.exo
+[  0%] Built target overlap-edge.h5m
+[  0%] Built target cube-mesh-no-geom.h5m
+[  0%] Built target pincell.h5m
+[  0%] Built target small_overlap.h5m
+[  0%] Built target brick.exo
+[  0%] Built target jezebel.h5m
+[  0%] Built target no_overlap_imp.h5m
+[  0%] Built target jezebel.exo
+[  0%] Built target small-tet-mesh.h5m
+[  0%] Built target cyl-brick.exo
+[  0%] Built target beam-overlaps.h5m
+[  0%] Built target cyl-brick.h5m
+[  0%] Built target small-tet-mesh.exo
+[  0%] Built target pincell-implicit.exo
+[ 58%] Built target Catch2
+[ 69%] Built target xdg
+[ 70%] Built target Catch2WithMain
+[ 70%] Linking CXX executable ray-fire
+[ 70%] Linking CXX executable tally-segments
+[ 71%] Linking CXX executable overlap-check
+[ 72%] Linking CXX executable find-volume
+[ 73%] Linking CXX executable particle-sim
+[ 73%] Linking CXX executable point-in-volume
+[ 73%] Linking CXX executable walk-elements
+[ 74%] Linking CXX executable test_mesh_internal
+[ 75%] Linking CXX executable test_find_element
+[ 75%] Linking CXX executable test_bvh
+[ 76%] Linking CXX executable test_closest
+[ 77%] Linking CXX executable test_config
+[ 77%] Linking CXX executable test_point_in_volume
+[ 78%] Linking CXX executable test_tet_intersection
+[ 78%] Linking CXX executable test_no_geom
+[ 79%] Linking CXX executable test_tet_containment
+[ 80%] Linking CXX executable test_ray_fire
+[ 81%] Linking CXX executable test_mesh_connectivity
+[ 81%] Linking CXX executable test_occluded
+[ 81%] Linking CXX executable test_normal
+[ 84%] Linking CXX executable test_measure
+[ 84%] Built target test_bbox
+[ 84%] Linking CXX executable test_tracks
+[ 84%] Linking CXX executable test_xdg_interface
+[ 84%] Linking CXX executable test_moab
+[ 85%] Linking CXX executable test_tally_segments
+[ 87%] Built target test_ray_duals
+[ 87%] Linking CXX executable test_overlap_check

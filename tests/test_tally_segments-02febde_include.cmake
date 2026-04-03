@@ -1,0 +1,5 @@
+if(EXISTS "/home/srsen/XDG/xdg/tests/test_tally_segments-02febde_tests.cmake")
+  include("/home/srsen/XDG/xdg/tests/test_tally_segments-02febde_tests.cmake")
+else()
+  add_test(test_tally_segments_NOT_BUILT-02febde test_tally_segments_NOT_BUILT-02febde)
+endif()

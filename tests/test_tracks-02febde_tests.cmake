@@ -1,0 +1,7 @@
+add_test( [==[test_tracks::Test Internal Tracks]==] /home/srsen/XDG/xdg/tests/test_tracks [==[Test Internal Tracks]==] --reporter console [==[--out=/dev/stdout]==]  )
+set_tests_properties( [==[test_tracks::Test Internal Tracks]==] PROPERTIES WORKING_DIRECTORY /home/srsen/XDG/xdg/tests SKIP_RETURN_CODE 4)
+add_test( [==[test_tracks::Test Intersecting Tracks]==] /home/srsen/XDG/xdg/tests/test_tracks [==[Test Intersecting Tracks]==] --reporter console [==[--out=/dev/stdout]==]  )
+set_tests_properties( [==[test_tracks::Test Intersecting Tracks]==] PROPERTIES WORKING_DIRECTORY /home/srsen/XDG/xdg/tests SKIP_RETURN_CODE 4)
+add_test( [==[test_tracks::Test Random Internal Tracks]==] /home/srsen/XDG/xdg/tests/test_tracks [==[Test Random Internal Tracks]==] --reporter console [==[--out=/dev/stdout]==]  )
+set_tests_properties( [==[test_tracks::Test Random Internal Tracks]==] PROPERTIES WORKING_DIRECTORY /home/srsen/XDG/xdg/tests SKIP_RETURN_CODE 4)
+set( test_tracks_TESTS [==[test_tracks::Test Internal Tracks]==] [==[test_tracks::Test Intersecting Tracks]==] [==[test_tracks::Test Random Internal Tracks]==])

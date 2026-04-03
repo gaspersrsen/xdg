@@ -1,0 +1,5 @@
+if(EXISTS "/home/srsen/XDG/xdg/tests/test_normal-02febde_tests.cmake")
+  include("/home/srsen/XDG/xdg/tests/test_normal-02febde_tests.cmake")
+else()
+  add_test(test_normal_NOT_BUILT-02febde test_normal_NOT_BUILT-02febde)
+endif()

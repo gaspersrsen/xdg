@@ -1,0 +1,5 @@
+if(EXISTS "/home/srsen/XDG/xdg/tests/test_find_element-02febde_tests.cmake")
+  include("/home/srsen/XDG/xdg/tests/test_find_element-02febde_tests.cmake")
+else()
+  add_test(test_find_element_NOT_BUILT-02febde test_find_element_NOT_BUILT-02febde)
+endif()

@@ -1,0 +1,5 @@
+if(EXISTS "/home/srsen/XDG/xdg/tests/test_point_in_volume-02febde_tests.cmake")
+  include("/home/srsen/XDG/xdg/tests/test_point_in_volume-02febde_tests.cmake")
+else()
+  add_test(test_point_in_volume_NOT_BUILT-02febde test_point_in_volume_NOT_BUILT-02febde)
+endif()

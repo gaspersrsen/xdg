@@ -1,0 +1,5 @@
+add_test( [==[test_no_geom::Test Mesh Without Geometry - MOAB_Interface]==] /home/srsen/XDG/xdg/tests/test_no_geom [==[Test Mesh Without Geometry - MOAB_Interface]==] --reporter console [==[--out=/dev/stdout]==]  )
+set_tests_properties( [==[test_no_geom::Test Mesh Without Geometry - MOAB_Interface]==] PROPERTIES WORKING_DIRECTORY /home/srsen/XDG/xdg/tests SKIP_RETURN_CODE 4)
+add_test( [==[test_no_geom::Test Mesh Without Geometry - LibMesh_Interface]==] /home/srsen/XDG/xdg/tests/test_no_geom [==[Test Mesh Without Geometry - LibMesh_Interface]==] --reporter console [==[--out=/dev/stdout]==]  )
+set_tests_properties( [==[test_no_geom::Test Mesh Without Geometry - LibMesh_Interface]==] PROPERTIES WORKING_DIRECTORY /home/srsen/XDG/xdg/tests SKIP_RETURN_CODE 4)
+set( test_no_geom_TESTS [==[test_no_geom::Test Mesh Without Geometry - MOAB_Interface]==] [==[test_no_geom::Test Mesh Without Geometry - LibMesh_Interface]==])

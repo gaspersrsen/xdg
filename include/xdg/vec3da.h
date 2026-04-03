@@ -181,7 +181,7 @@ namespace fmt {
 template<>
 struct formatter<xdg::Vec3da> : formatter<std::string> {
   template<typename FormatContext>
-  auto format(const xdg::Vec3da& v, FormatContext& ctx)
+  auto format(const xdg::Vec3da& v, FormatContext& ctx) const
   {
     return formatter<std::string>::format(
       fmt::format("({}, {}, {})", v.x, v.y, v.z), ctx);

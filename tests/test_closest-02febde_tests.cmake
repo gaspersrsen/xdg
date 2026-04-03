@@ -1,0 +1,5 @@
+add_test( [==[test_closest::Test Mesh Mock]==] /home/srsen/XDG/xdg/tests/test_closest [==[Test Mesh Mock]==] --reporter console [==[--out=/dev/stdout]==]  )
+set_tests_properties( [==[test_closest::Test Mesh Mock]==] PROPERTIES WORKING_DIRECTORY /home/srsen/XDG/xdg/tests SKIP_RETURN_CODE 4)
+add_test( [==[test_closest::Closest Point Unit Test]==] /home/srsen/XDG/xdg/tests/test_closest [==[Closest Point Unit Test]==] --reporter console [==[--out=/dev/stdout]==]  )
+set_tests_properties( [==[test_closest::Closest Point Unit Test]==] PROPERTIES WORKING_DIRECTORY /home/srsen/XDG/xdg/tests SKIP_RETURN_CODE 4)
+set( test_closest_TESTS [==[test_closest::Test Mesh Mock]==] [==[test_closest::Closest Point Unit Test]==])

@@ -1,0 +1,5 @@
+if(EXISTS "/home/srsen/XDG/xdg/tests/test_ray_fire-02febde_tests.cmake")
+  include("/home/srsen/XDG/xdg/tests/test_ray_fire-02febde_tests.cmake")
+else()
+  add_test(test_ray_fire_NOT_BUILT-02febde test_ray_fire_NOT_BUILT-02febde)
+endif()

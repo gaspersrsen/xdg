@@ -1,0 +1,5 @@
+if(EXISTS "/home/srsen/XDG/xdg/tests/test_moab-02febde_tests.cmake")
+  include("/home/srsen/XDG/xdg/tests/test_moab-02febde_tests.cmake")
+else()
+  add_test(test_moab_NOT_BUILT-02febde test_moab_NOT_BUILT-02febde)
+endif()

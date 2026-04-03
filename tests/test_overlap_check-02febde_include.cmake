@@ -1,0 +1,5 @@
+if(EXISTS "/home/srsen/XDG/xdg/tests/test_overlap_check-02febde_tests.cmake")
+  include("/home/srsen/XDG/xdg/tests/test_overlap_check-02febde_tests.cmake")
+else()
+  add_test(test_overlap_check_NOT_BUILT-02febde test_overlap_check_NOT_BUILT-02febde)
+endif()

@@ -1,0 +1,5 @@
+if(EXISTS "/home/srsen/XDG/xdg/tests/test_closest-02febde_tests.cmake")
+  include("/home/srsen/XDG/xdg/tests/test_closest-02febde_tests.cmake")
+else()
+  add_test(test_closest_NOT_BUILT-02febde test_closest_NOT_BUILT-02febde)
+endif()

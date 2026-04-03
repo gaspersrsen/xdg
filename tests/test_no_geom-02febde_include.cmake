@@ -1,0 +1,5 @@
+if(EXISTS "/home/srsen/XDG/xdg/tests/test_no_geom-02febde_tests.cmake")
+  include("/home/srsen/XDG/xdg/tests/test_no_geom-02febde_tests.cmake")
+else()
+  add_test(test_no_geom_NOT_BUILT-02febde test_no_geom_NOT_BUILT-02febde)
+endif()

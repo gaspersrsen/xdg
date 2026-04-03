@@ -1,0 +1,5 @@
+add_test( [==[test_ray_fire::Ray Fire on MeshMock (per-backend sections) - Embree_Raytracer]==] /home/srsen/XDG/xdg/tests/test_ray_fire [==[Ray Fire on MeshMock (per-backend sections) - Embree_Raytracer]==] --reporter console [==[--out=/dev/stdout]==]  )
+set_tests_properties( [==[test_ray_fire::Ray Fire on MeshMock (per-backend sections) - Embree_Raytracer]==] PROPERTIES WORKING_DIRECTORY /home/srsen/XDG/xdg/tests SKIP_RETURN_CODE 4)
+add_test( [==[test_ray_fire::Ray Fire on MeshMock (per-backend sections) - GPRT_Raytracer]==] /home/srsen/XDG/xdg/tests/test_ray_fire [==[Ray Fire on MeshMock (per-backend sections) - GPRT_Raytracer]==] --reporter console [==[--out=/dev/stdout]==]  )
+set_tests_properties( [==[test_ray_fire::Ray Fire on MeshMock (per-backend sections) - GPRT_Raytracer]==] PROPERTIES WORKING_DIRECTORY /home/srsen/XDG/xdg/tests SKIP_RETURN_CODE 4)
+set( test_ray_fire_TESTS [==[test_ray_fire::Ray Fire on MeshMock (per-backend sections) - Embree_Raytracer]==] [==[test_ray_fire::Ray Fire on MeshMock (per-backend sections) - GPRT_Raytracer]==])
